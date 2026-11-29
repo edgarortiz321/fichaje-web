@@ -156,6 +156,43 @@ h3{font-size:clamp(26px,3vw,34px);font-weight:700}
 .ch h3{margin-bottom:8px}
 .ch p{margin:0;color:var(--mute)}
 @media(max-width:760px){.bio-grid{grid-template-columns:minmax(0,1fr)}.ch{grid-template-columns:minmax(0,1fr);gap:4px}}
+/* producción */
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+.svc article{background:var(--bg2);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:10px}
+.svc h3{font-size:28px}
+.svc p{margin:0;color:var(--mute);font-size:15px}
+.svc ul{margin:4px 0 0;padding:0;list-style:none;font-size:14px}
+.svc li{padding:7px 0;border-top:1px solid var(--line)}
+.svc li::before{content:"— ";color:var(--camel)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:36px 0 28px;border-top:1px solid var(--line)}
+.steps div{padding:16px 16px 0 0}
+.steps b{display:block;font:900 22px/1.1 var(--d);text-transform:uppercase}
+.steps span{color:var(--mute);font-size:14px}
+.steps i{font-style:normal;color:var(--camel);font:italic 22px var(--serif)}
+@media(max-width:980px){.svc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:600px){.svc,.steps{grid-template-columns:minmax(0,1fr)}}
+/* beats */
+.bt-tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:32px 0 10px}
+.bt-tools input{font:16px Archivo,system-ui,sans-serif;background:var(--bg2);color:var(--ink);border:1px solid var(--line);padding:0 14px;min-height:44px;flex:1 1 220px;max-width:340px}
+.bt{list-style:none;margin:0;padding:0}
+.bt li{display:grid;grid-template-columns:64px 48px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.bt .cv{width:64px;height:64px;object-fit:cover;background:radial-gradient(circle at 30% 30%,#3a2c1f,#111);display:block}
+.bt .pp{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center}
+.bt li.on .pp{background:var(--camel);border-color:var(--camel);color:#120f0c}
+.bt .t{font:900 clamp(20px,2.4vw,28px)/1.05 var(--d);text-transform:uppercase}
+.bt .m{color:var(--mute);font-size:14px;margin-top:2px}
+.bt .m span{white-space:nowrap}
+.bt .bar{height:6px;background:#ffffff14;margin-top:10px;cursor:pointer;position:relative}
+.bt .bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--camel)}
+.bt .sold{font-size:13px;color:var(--camel);font-weight:600;white-space:nowrap}
+.bt-empty{padding:36px;border:1px dashed var(--line);text-align:center;color:var(--mute)}
+@media(max-width:640px){.bt li{grid-template-columns:48px minmax(0,1fr);row-gap:10px}.bt .cv{display:none}.bt li>.c{grid-column:1/-1}.bt li>.c .btn{width:100%;justify-content:center}}
+dialog.cons{background:var(--bg2);color:var(--ink);border:1px solid var(--line);padding:24px;max-width:420px;width:calc(100% - 32px)}
+dialog.cons::backdrop{background:#000b}
+dialog.cons h3{font-size:30px;margin-bottom:6px}
+dialog.cons .opts{display:grid;gap:10px;margin:18px 0 6px}
+dialog.cons .opts .btn{justify-content:center}
+.x2{position:absolute;top:8px;right:8px;background:none;border:0;color:var(--ink);font-size:28px;width:44px;height:44px;cursor:pointer}
 /* foto editorial */
 .ed{margin:36px 0 0;position:relative}
 .ed img{width:100%;aspect-ratio:4/5;object-fit:cover}
@@ -200,7 +237,7 @@ details.long{margin-top:28px;border:1px solid var(--line);padding:0 22px}
 details.long summary{cursor:pointer;padding:18px 0;font-weight:600;min-height:44px}
 details.long p{color:var(--mute);max-width:70ch}
 /* contact */
-.channels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.channels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
 .channels button{background:var(--bg2);border:1px solid var(--line);color:var(--ink);padding:20px;text-align:left;cursor:pointer;min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
 .channels button[aria-pressed=true]{border-color:var(--camel);box-shadow:inset 0 0 0 1px var(--camel)}
 .channels b{font:900 26px/1 var(--d);text-transform:uppercase}
@@ -271,7 +308,7 @@ footer{border-top:1px solid var(--line);padding:56px max(5vw,18px) 34px}
   <a class="logo" href="#inicio" aria-label="FICHAJE, inicio">FICHAJE</a>
   <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 26 26"><path d="M3 8h20M3 18h20" stroke="currentColor" stroke-width="2"/></svg></button>
   <ul id="menu">
-    <li><a href="#escuchar">Escuchar</a></li><li><a href="#musica">Música</a></li><li><a href="#videos">Videos</a></li><li><a href="#bio">Bio</a></li><li><a href="#visuals">Visuals</a></li><li><a href="#shows">Shows</a></li><li><a href="#epk">Press kit</a></li><li><a href="#contacto">Contacto</a></li>
+    <li><a href="#musica">Música</a></li><li><a href="#videos">Videos</a></li><li><a href="#bio">Bio</a></li><li><a href="#shows">Shows</a></li><li><a href="#produccion">Producción</a></li><li><a href="#beats">Beats</a></li><li><a href="#epk">Press kit</a></li><li><a href="#contacto">Contacto</a></li>
   </ul>
 </header>
 
@@ -341,6 +378,28 @@ footer{border-top:1px solid var(--line);padding:56px max(5vw,18px) 34px}
   </div>
 </section>
 
+<section class="band vids" id="produccion">
+  <div class="wrap">
+    <p class="lab">Servicios</p>
+    <h2>Producción</h2>
+    <p class="lead" id="prodIntro"></p>
+    <div class="svc" id="svc"></div>
+    <div class="steps" id="steps"></div>
+    <div class="cta"><a class="btn camel" href="#contacto" data-ch="produccion">Cotizar mi proyecto</a><a class="btn ghost" href="#beats">Escuchar beats</a></div>
+  </div>
+</section>
+
+<section class="band" id="beats">
+  <div class="wrap">
+    <p class="lab">Beat store</p>
+    <h2>Beats disponibles</h2>
+    <p class="lead">Escucha los previews. Si uno es para ti, consúltalo y te pasamos licencias y precio.</p>
+    <div class="bt-tools"><input id="btq" type="search" placeholder="Buscar por nombre, estilo o BPM" aria-label="Buscar beats"><div class="filters" id="btf" role="group" aria-label="Filtrar por estilo" style="margin:0"></div></div>
+    <ul class="bt" id="btl"></ul>
+  </div>
+</section>
+<dialog class="cons" id="cons" aria-labelledby="consT"><button class="x2" type="button" aria-label="Cerrar" id="consX">×</button><p class="lab" style="margin:0 0 6px">Consultar beat</p><h3 id="consT"></h3><p id="consM" style="color:var(--mute);margin:0;font-size:15px"></p><div class="opts" id="consO"></div></dialog>
+
 <section class="band vids" id="visuals">
   <div class="wrap">
     <p class="lab">Galería</p>
@@ -384,13 +443,15 @@ footer{border-top:1px solid var(--line);padding:56px max(5vw,18px) 34px}
     <div class="channels" id="channels" role="group" aria-label="Tipo de contacto">
       <button type="button" data-ch="booking"><b>Booking</b><span>Shows y presentaciones</span></button>
       <button type="button" data-ch="prensa"><b>Prensa</b><span>Entrevistas y medios</span></button>
-      <button type="button" data-ch="colab"><b>Colabs</b><span>Música y producción</span></button>
+      <button type="button" data-ch="colab"><b>Colabs</b><span>Features y música</span></button>
+      <button type="button" data-ch="produccion"><b>Producción</b><span>Beats a medida, mezcla, estudio</span></button>
+      <button type="button" data-ch="beats"><b>Beats</b><span>Licencias de beats</span></button>
       <button type="button" data-ch="management"><b>Management</b><span>@santo______6 · marcas y oportunidades</span></button>
     </div>
     <form class="f" id="form" novalidate>
       <label>Nombre<input id="f-name" name="nombre" required autocomplete="name"></label>
       <label>Email<input id="f-email" name="email" type="email" required autocomplete="email"></label>
-      <label>Asunto<select id="f-type" name="tipo"><option value="booking">Booking y presentaciones</option><option value="prensa">Prensa y entrevistas</option><option value="colab">Colaboraciones musicales</option><option value="management">Management y comercial</option></select></label>
+      <label>Asunto<select id="f-type" name="tipo"><option value="booking">Booking y presentaciones</option><option value="prensa">Prensa y entrevistas</option><option value="colab">Colaboraciones musicales</option><option value="produccion">Servicios de producción</option><option value="beats">Compra de beats</option><option value="management">Management y comercial</option></select></label>
       <label>Organización / medio<input id="f-org" name="organizacion"></label>
       <div class="bk" id="bk"><label>Ciudad y país del evento<input id="f-city" name="ciudad"></label><label>Fecha tentativa<input id="f-date" name="fecha" type="date"></label></div>
       <label class="full">Mensaje<textarea id="f-msg" name="mensaje" required></textarea></label>
@@ -511,6 +572,11 @@ function render(){
   // social
   const soc=[['Instagram',L.instagram],['TikTok',L.tiktok],['YouTube',L.youtube],['Spotify',L.spotify],['Apple Music',L.appleMusic]];
   $('#social').innerHTML=soc.map(([n,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${n}</a></li>`).join('');
+  // producción
+  const P=D.production;
+  if(P){$('#prodIntro').textContent=P.intro;
+    $('#svc').innerHTML=P.services.map(x=>`<article class="rv"><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p><ul>${x.points.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></article>`).join('');
+    $('#steps').innerHTML=P.steps.map((x,i)=>`<div><i>${i+1}.</i><b>${esc(x.title)}</b><span>${esc(x.text)}</span></div>`).join('');}
   observe();
 }
 
@@ -557,6 +623,59 @@ if(D.config.ga4Id){const s=document.createElement('script');s.async=1;s.src='htt
   document.addEventListener('click',e=>{const a=e.target.closest('a[target=_blank]');if(a)gtag('event','click_platform',{link_url:a.href})})}
 
 render();
+
+// ---- beat store
+const BT={list:[],tag:'Todos',q:'',audio:new Audio(),cur:null};
+BT.audio.preload='none';
+const fmt=t=>isFinite(t)?Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'):'';
+const ICON={play:'<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3l10 6-10 6z" fill="currentColor"/></svg>',pause:'<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 3h4v12H4zM10 3h4v12h-4z" fill="currentColor"/></svg>'};
+function drawBeats(){
+  const L=$('#btl');
+  const tags=['Todos',...new Set(BT.list.flatMap(b=>b.tags||[]))].slice(0,12);
+  $('#btf').innerHTML=tags.length>1?tags.map(t=>`<button type="button" aria-pressed="${t===BT.tag}">${esc(t)}</button>`).join(''):'';
+  $('#btf').querySelectorAll('button').forEach(b=>b.onclick=()=>{BT.tag=b.textContent;drawBeats()});
+  const q=BT.q.toLowerCase();
+  const items=BT.list.filter(b=>(BT.tag==='Todos'||(b.tags||[]).includes(BT.tag))&&(!q||[b.title,b.key,String(b.bpm||''),...(b.tags||[])].join(' ').toLowerCase().includes(q)));
+  if(!BT.list.length){L.innerHTML=`<li class="bt-empty" style="display:block">Nuevos beats muy pronto. ¿Buscas algo hecho para tu tema? <a href="#produccion">Mira los servicios de producción</a>.</li>`;return}
+  if(!items.length){L.innerHTML=`<li class="bt-empty" style="display:block">Ningún beat coincide con la búsqueda.</li>`;return}
+  L.innerHTML=items.map(b=>`<li data-id="${esc(b.id)}" class="${BT.cur===b.id?'on':''}">
+    ${b.cover?`<img class="cv" loading="lazy" src="${esc(b.cover)}" alt="">`:'<span class="cv"></span>'}
+    <button class="pp" type="button" aria-label="Reproducir ${esc(b.title)}">${BT.cur===b.id&&!BT.audio.paused?ICON.pause:ICON.play}</button>
+    <div><div class="t">${esc(b.title)}</div><div class="m">${[b.bpm?`<span>${esc(b.bpm)} BPM</span>`:'',b.key?`<span>${esc(b.key)}</span>`:'',...(b.tags||[]).map(t=>`<span>${esc(t)}</span>`)].filter(Boolean).join(' · ')} <span class="tm"></span></div><div class="bar" role="slider" aria-label="Avance" tabindex="0"><i></i></div></div>
+    <div class="c">${b.status==='vendido'?'<span class="sold">Vendido</span>':`<button class="btn ghost" type="button" data-cons>Consultar</button>`}</div></li>`).join('');
+  L.querySelectorAll('li[data-id]').forEach(li=>{
+    const b=BT.list.find(x=>x.id===li.dataset.id);
+    li.querySelector('.pp').onclick=()=>toggleBeat(b);
+    const bar=li.querySelector('.bar');
+    bar.onclick=e=>{if(BT.cur!==b.id)return toggleBeat(b);const r=bar.getBoundingClientRect();BT.audio.currentTime=(e.clientX-r.left)/r.width*(BT.audio.duration||0)};
+    bar.onkeydown=e=>{if(BT.cur!==b.id)return;if(e.key==='ArrowRight')BT.audio.currentTime+=5;if(e.key==='ArrowLeft')BT.audio.currentTime-=5};
+    const c=li.querySelector('[data-cons]');if(c)c.onclick=()=>consult(b);
+  });
+}
+function toggleBeat(b){
+  const A=BT.audio;
+  if(BT.cur===b.id){A.paused?A.play().catch(()=>{}):A.pause();return}
+  BT.cur=b.id;A.src=b.audio;A.play().catch(()=>{});drawBeats();
+}
+['play','pause','ended'].forEach(ev=>BT.audio.addEventListener(ev,()=>{const li=document.querySelector(`#btl li[data-id="${CSS.escape(BT.cur||'')}"]`);if(!li)return;const on=!BT.audio.paused;li.classList.toggle('on',on||ev==='pause');li.querySelector('.pp').innerHTML=on?ICON.pause:ICON.play;if(ev==='ended'){li.querySelector('.bar i').style.width='0'}}));
+BT.audio.addEventListener('timeupdate',()=>{const li=document.querySelector(`#btl li[data-id="${CSS.escape(BT.cur||'')}"]`);if(!li)return;const A=BT.audio;li.querySelector('.bar i').style.width=(A.duration?A.currentTime/A.duration*100:0)+'%';li.querySelector('.tm').textContent='· '+fmt(A.currentTime)+' / '+fmt(A.duration)});
+$('#btq').addEventListener('input',e=>{BT.q=e.target.value;drawBeats()});
+function consult(b){
+  const C=D.config,msg=`Hola FICHAJE, me interesa el beat "${b.title}"${b.bpm?' ('+b.bpm+' BPM)':''}. ¿Qué licencias y precios tienes?`;
+  $('#consT').textContent=b.title;$('#consM').textContent=(D.config.whatsapp?'WhatsApp y el formulario llevan el mensaje listo. ':'El formulario lleva el mensaje listo. ')+'En Instagram lo copiamos para que solo lo pegues.';
+  const o=[];
+  if(C.whatsapp)o.push(`<a class="btn camel" target="_blank" rel="noopener" href="https://wa.me/${esc(String(C.whatsapp).replace(/\D/g,''))}?text=${encodeURIComponent(msg)}">WhatsApp</a>`);
+  o.push(`<a class="btn ${C.whatsapp?'ghost':'camel'}" target="_blank" rel="noopener" href="https://ig.me/m/fichaje.als" id="consIG">Mensaje en Instagram</a>`);
+  o.push(`<button class="btn ghost" type="button" id="consF">Formulario de contacto</button>`);
+  $('#consO').innerHTML=o.join('');
+  $('#consIG').onclick=()=>{try{navigator.clipboard.writeText(msg)}catch(e){}};
+  $('#consF').onclick=()=>{$('#cons').close();setCh('beats');$('#f-msg').value=msg;$('#contacto').scrollIntoView({behavior:'smooth'});setTimeout(()=>$('#f-name').focus(),600)};
+  if(window.gtag)gtag('event','beat_consult',{beat:b.title});
+  $('#cons').showModal();
+}
+$('#consX').onclick=()=>$('#cons').close();
+$('#cons').addEventListener('click',e=>{if(e.target===$('#cons'))$('#cons').close()});
+if(location.protocol.startsWith('http'))fetch('/api/beats.php',{cache:'no-store'}).then(r=>r.ok?r.json():{beats:[]}).then(j=>{BT.list=j.beats||[];drawBeats()}).catch(()=>drawBeats());else drawBeats();
 // contenido editable desde el panel: content/site.json sobrescribe los datos incrustados
 if(location.protocol.startsWith('http'))fetch('content/site.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j){D=j;render()}}).catch(()=>{});
 }

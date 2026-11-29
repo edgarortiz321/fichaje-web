@@ -15,7 +15,8 @@
     "bioImage": "assets/img/galeria/fichaje-07-estudio-web.webp",
     "bioCaption": "Del beat a la voz: todo empieza en el estudio.",
     "playerImage": "assets/img/galeria/fichaje-02-obelisco-web.webp",
-    "lastSync": "2026-11-26"
+    "lastSync": "2026-11-26",
+    "whatsapp": ""
   },
   "links": {
     "instagram": "https://www.instagram.com/fichaje.als/",
@@ -355,5 +356,64 @@
     "text": "El primer adelanto ya salió: LA NOTA MÁS BACANA DEL PLANETA con ELEK. Míralo en su canal de YouTube.",
     "url": "https://www.youtube.com/watch?v=rmqvTeXcfGE",
     "cta": "Ver el adelanto"
+  },
+  "production": {
+    "intro": "Antes de ser intérprete, FICHAJE fue productor. Desde 2019 construye beats y canciones desde la consola, y hoy pone ese oficio al servicio de otros artistas.",
+    "services": [
+      {
+        "title": "Beats a medida",
+        "text": "Instrumentales hechas desde cero para tu proyecto: trap, drill, hip-hop o lo que el tema pida.",
+        "points": [
+          "Sesión de referencias para definir el sonido",
+          "Arreglo pensado para tu voz y tu tema",
+          "Formatos de entrega a convenir"
+        ]
+      },
+      {
+        "title": "Producción completa",
+        "text": "De la idea al tema terminado, con alguien que entiende el beat y la voz.",
+        "points": [
+          "Dirección artística y de la sesión",
+          "Beat, grabación y edición vocal",
+          "Acompañamiento hasta el máster"
+        ]
+      },
+      {
+        "title": "Mezcla y máster",
+        "text": "Tu tema con claridad, pegada y volumen listo para plataformas.",
+        "points": [
+          "Mezcla de voces e instrumental",
+          "Máster para Spotify, Apple Music y YouTube",
+          "Alcance y revisiones acordados antes de empezar"
+        ]
+      },
+      {
+        "title": "Grabación en estudio",
+        "text": "Sesiones con dirección vocal para que la toma salga como la imaginas.",
+        "points": [
+          "Dirección vocal en la sesión",
+          "Edición y selección de tomas",
+          "Consulta disponibilidad y ubicación"
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Cuéntanos",
+        "text": "Tu tema, referencias y lo que necesitas."
+      },
+      {
+        "title": "Propuesta",
+        "text": "Alcance, tiempos y presupuesto."
+      },
+      {
+        "title": "Producción",
+        "text": "Trabajo en estudio con revisiones."
+      },
+      {
+        "title": "Entrega",
+        "text": "Archivos finales listos para publicar."
+      }
+    ]
   }
 }

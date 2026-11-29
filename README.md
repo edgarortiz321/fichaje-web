@@ -41,10 +41,15 @@ Pega el ID del artista en `config.spotifyArtistId` (en la app: perfil del artist
 - **Reproductores:** en `featured`/`highlights` pega `spotifyEmbed` (https://open.spotify.com/embed/album/ID) o `appleEmbed`.
 - **Portadas:** campo `cover` con la ruta de la imagen.
 
-## Desplegar
-**Netlify (recomendado, incluye panel):** sube el repo a GitHub → New site en Netlify → publica la raíz. Activa *Identity* + *Git Gateway*, invita al artista/equipo, y entra a `tudominio.com/admin`. Los cambios en el panel se guardan en `content/site.json` y el sitio los carga al instante (index.html lee ese archivo al abrir).
-**Vercel / Cloudflare Pages / hosting tradicional:** sube la carpeta tal cual. (El panel requiere Netlify Identity o configurar otro backend de Decap.)
-Dominio: apunta el DNS a tu hosting y activa HTTPS.
+## Publicación
+El sitio se publica en Hostinger desde GitHub (edgarortiz321/fichaje-web, rama main) con implementación automática: cada push a main se publica solo en https://fchj.studio.
+
+## Beats y producción
+- La sección Producción se edita en `content/site.json` → `production`.
+- La tienda de beats se administra en **https://fchj.studio/beats-admin/** (contraseña; se cambia desde el mismo panel). Ahí se suben previews MP3 (máx. 20 MB) con portada, BPM, tono y estilos; se ocultan, se marcan como vendidos, se reordenan o se eliminan.
+- Los beats NO están en GitHub: se guardan en el servidor en `domains/fchj.studio/fichaje-beats/` (fuera de public_html, para que los despliegues no los borren). Si esa carpeta no tiene permisos, se usa `public_html/beats-data/` protegida. Haz copia de esa carpeta de vez en cuando.
+- Sube solo previews con tag de voz: lo que se reproduce en la web se puede grabar.
+- El botón Consultar ofrece Instagram, formulario y, si se completa `config.whatsapp` (número con código de país, ej. 5491112345678), WhatsApp con el mensaje listo.
 
 ## Versión en inglés
 Duplica `content/site.json` como `content/site.en.json`, genera `/en/index.html` con `lang="en"` y descomenta la etiqueta `hreflang="en"` del `<head>`.

@@ -9,5 +9,5 @@ html = (R/'src/template.html').read_text(encoding='utf-8').replace('__URL__', ur
 (R/'index.html').write_text(html, encoding='utf-8')
 today = datetime.date.today().isoformat()
 (R/'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>{url}/</loc><lastmod>{today}</lastmod><priority>1.0</priority></url>\n  <url><loc>{url}/epk/FICHAJE-EPK.pdf</loc><lastmod>{today}</lastmod></url>\n</urlset>\n')
-(R/'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: {url}/sitemap.xml\n')
+(R/'robots.txt').write_text(f'User-agent: *\nAllow: /\nDisallow: /beats-admin/\nDisallow: /api/\nSitemap: {url}/sitemap.xml\n')
 print('ok', len(html))

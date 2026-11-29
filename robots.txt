@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
+Disallow: /beats-admin/
+Disallow: /api/
 Sitemap: https://fchj.studio/sitemap.xml
