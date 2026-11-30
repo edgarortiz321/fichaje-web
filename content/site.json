@@ -15,7 +15,7 @@
     "bioImage": "assets/img/galeria/fichaje-07-estudio-web.webp",
     "bioCaption": "Del beat a la voz: todo empieza en el estudio.",
     "playerImage": "assets/img/galeria/fichaje-02-obelisco-web.webp",
-    "lastSync": "2026-11-26",
+    "lastSync": "2026-11-30",
     "whatsapp": ""
   },
   "links": {
@@ -32,34 +32,45 @@
     "camelgang": "https://www.instagram.com/certifiedcamelgang/"
   },
   "featured": {
-    "title": "TUCUMÁN 446",
-    "artists": "FICHAJE & Donyy",
-    "type": "Álbum",
-    "date": "2025-11-27",
-    "label": "New Sound Society",
-    "meta": "13 canciones · 26:14 · Producción de Donyy",
-    "note": "Edición Deluxe con 18 canciones desde el 24 abr 2026.",
+    "title": "POLÍTICAMENTE INCORRECTO",
+    "artists": "FICHAJE",
+    "type": "Mixtape",
+    "date": "2026-11-27",
+    "label": "Certified Camel Gang",
+    "meta": "14 canciones · 31:52 · Con ELEK, An2Anfr, Baby Libra, Dimaro RR y Sonder Soüsa",
+    "note": "Mixtape completo también en YouTube.",
     "cover": "",
-    "url": "https://open.spotify.com/album/0y2bUJ2bHY3L1plovurOS7",
+    "url": "https://open.spotify.com/album/5UUXI0ZAFhtT0rMta1Vt5w",
     "appleEmbed": "",
-    "spotifyEmbed": "https://open.spotify.com/embed/album/0y2bUJ2bHY3L1plovurOS7?utm_source=generator&theme=0",
+    "spotifyEmbed": "https://open.spotify.com/embed/album/5UUXI0ZAFhtT0rMta1Vt5w?utm_source=generator&theme=0",
     "tracks": [
-      "i n t r o (ec)",
-      "NANI",
-      "LORE (feat. Polo38)",
-      "HACK",
-      "#CertifiedCamelGang ©",
-      "McLaren",
-      "Soportarlo Tanto (con BIXI KAT)",
-      "7AM",
-      "BOB DYLAN",
-      "PHINEAS & FERB",
-      "ÜKMYNAME",
-      "TOQUI",
-      "ROAD 2 RICHES (outro)"
+      "Si Supieran las Ganas que Tengo",
+      "Diggin en el Thrift Shop",
+      "Steve Job (con 29!)",
+      "Héctor & Tito (feat. An2Anfr)",
+      "DE GEA",
+      "Agua Mineral (feat. Baby Libra)",
+      "NO COPIO DE NINGUNO",
+      "FUMA RIE COGE & BEBE",
+      "LA NOTA MÁS BACANA DEL PLANETA (feat. ELEK)",
+      "George Best",
+      "Alérgico a la Casa (feat. Dimaro RR)",
+      "Talón de Aquiles (feat. Sonder Soüsa)",
+      "Ojo Cerrado",
+      "Fiel a mi #CCG"
     ]
   },
   "highlights": [
+    {
+      "title": "POLÍTICAMENTE INCORRECTO",
+      "artists": "FICHAJE · 14 canciones",
+      "type": "Mixtape",
+      "date": "2026-11-27",
+      "url": "https://open.spotify.com/album/5UUXI0ZAFhtT0rMta1Vt5w",
+      "appleEmbed": "",
+      "cover": "",
+      "spotifyEmbed": "https://open.spotify.com/embed/album/5UUXI0ZAFhtT0rMta1Vt5w?utm_source=generator&theme=0"
+    },
     {
       "title": "Todo que ver",
       "artists": "DIEM V, Fiebre & FICHAJE",
@@ -90,6 +101,20 @@
     }
   ],
   "releases": [
+    {
+      "title": "POLÍTICAMENTE INCORRECTO",
+      "feat": "Mixtape · 14 temas",
+      "type": "Mixtape",
+      "year": 2026,
+      "url": "https://open.spotify.com/album/5UUXI0ZAFhtT0rMta1Vt5w"
+    },
+    {
+      "title": "Sin Pensar En Na",
+      "feat": "Frijo, MP El Juvenil y 8",
+      "type": "Single",
+      "year": 2026,
+      "url": "https://open.spotify.com/album/2ZPIyY4ioceeawFleFmndR"
+    },
     {
       "title": "LA NOTA MÁS BACANA DEL PLANETA",
       "feat": "ELEK",
@@ -208,6 +233,11 @@
     }
   ],
   "videos": [
+    {
+      "title": "POLÍTICAMENTE INCORRECTO (mixtape completo)",
+      "id": "EN2OMNQ1Orc",
+      "kind": "Full mixtape"
+    },
     {
       "title": "LA NOTA MÁS BACANA DEL PLANETA (con ELEK)",
       "id": "rmqvTeXcfGE",
@@ -351,11 +381,11 @@
     "RECORD BREAKER"
   ],
   "upcoming": {
-    "kicker": "Próximo mixtape",
+    "kicker": "Ya disponible",
     "title": "POLÍTICAMENTE INCORRECTO",
-    "text": "El primer adelanto ya salió: LA NOTA MÁS BACANA DEL PLANETA con ELEK. Míralo en su canal de YouTube.",
-    "url": "https://www.youtube.com/watch?v=rmqvTeXcfGE",
-    "cta": "Ver el adelanto"
+    "text": "El mixtape ya salió: 14 temas con ELEK, An2Anfr, Baby Libra, Dimaro RR y Sonder Soüsa. Escúchalo completo en Spotify o míralo en YouTube.",
+    "url": "https://open.spotify.com/album/5UUXI0ZAFhtT0rMta1Vt5w",
+    "cta": "Escuchar el mixtape"
   },
   "production": {
     "intro": "Antes de ser intérprete, FICHAJE fue productor. Desde 2019 construye beats y canciones desde la consola, y hoy pone ese oficio al servicio de otros artistas.",
