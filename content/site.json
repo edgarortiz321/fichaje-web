@@ -15,7 +15,7 @@
     "bioImage": "assets/img/galeria/fichaje-07-estudio-web.webp",
     "bioCaption": "Del beat a la voz: todo empieza en el estudio.",
     "playerImage": "assets/img/galeria/fichaje-02-obelisco-web.webp",
-    "lastSync": "2026-11-30",
+    "lastSync": "2026-12-07",
     "whatsapp": ""
   },
   "links": {
@@ -270,6 +270,11 @@
     }
   ],
   "gallery": [
+    {
+      "src": "assets/img/galeria/fichaje-20261205-con-donyy-web.webp",
+      "alt": "FICHAJE y Donyy sentados en el piso de un pasillo de noche",
+      "caption": "Buenos Aires"
+    },
     {
       "src": "assets/img/galeria/fichaje-01-retrato-bn-web.webp",
       "alt": "Retrato en blanco y negro",
