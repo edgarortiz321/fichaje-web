@@ -15,8 +15,9 @@
     "bioImage": "assets/img/galeria/fichaje-07-estudio-web.webp",
     "bioCaption": "Del beat a la voz: todo empieza en el estudio.",
     "playerImage": "assets/img/galeria/fichaje-02-obelisco-web.webp",
-    "lastSync": "2026-12-07",
-    "whatsapp": ""
+    "lastSync": "2026-12-14",
+    "whatsapp": "",
+    "showBeats": false
   },
   "links": {
     "instagram": "https://www.instagram.com/fichaje.als/",
@@ -270,6 +271,21 @@
     }
   ],
   "gallery": [
+    {
+      "src": "assets/img/galeria/fichaje-20261204-cantando-en-vivo-web.webp",
+      "alt": "FICHAJE cantando con micrófono en el escenario de Primer Piso, Quito Arg Fest",
+      "caption": "Foto: @dondedescansanlosanimales"
+    },
+    {
+      "src": "assets/img/galeria/fichaje-20261204-en-vivo-primer-piso-web.webp",
+      "alt": "FICHAJE rapeando de perfil con micrófono y botella de agua en Primer Piso, Quito Arg Fest",
+      "caption": "Foto: @dondedescansanlosanimales"
+    },
+    {
+      "src": "assets/img/galeria/fichaje-20261204-backstage-con-donyy-web.webp",
+      "alt": "FICHAJE y Donyy en el backstage de Quito Arg Fest",
+      "caption": "Foto: @dondedescansanlosanimales"
+    },
     {
       "src": "assets/img/galeria/fichaje-20261205-con-donyy-web.webp",
       "alt": "FICHAJE y Donyy sentados en el piso de un pasillo de noche",
