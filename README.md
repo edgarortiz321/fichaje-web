@@ -56,3 +56,13 @@ Duplica `content/site.json` como `content/site.en.json`, genera `/en/index.html`
 
 ## Datos verificados (nov 2026)
 Discografía tomada de Apple Music (artista 1602309567), Qobuz (TUCUMÁN 446, 27/11/2025, New Sound Society, 13 temas, prod. Donyy) y Shazam (Todo que ver, 26/02/2026, DIEM V, Fiebre & FICHAJE). Biografía según la información del artista. No se publicaron cifras de reproducciones, premios ni fechas de shows. **Falta confirmar:** fecha y enlace de BASTAPAPA, ID de Spotify, canal de YouTube, TikTok y email de contacto.
+
+## Promo FCHJ STASH KIT (códigos de un solo uso)
+Todo se maneja desde **fchj.studio/beats-admin → "Stash Kit (códigos)"** (misma contraseña del panel de beats). Nada de esto vive en el repositorio: los códigos y el .zip se guardan en la carpeta privada del servidor.
+1. **Subir el kit** (.zip). Se sube por partes, así que puede pesar lo que sea.
+2. **Generar códigos** (formato `FCHJ-XXXX-XXXX`, sin letras confusas como O/0 o I/1).
+3. **Activar promo** → aparece la sección "Descarga FCHJ STASH KIT VOL.1" en la web y el enlace "Stash Kit" en el menú. Pausar la oculta al instante.
+4. Por cada fan que cumple los pasos: **"Dar el siguiente código"** → copia el mensaje y pégalo en el DM. El enlace ya trae el código puesto.
+- Cada código: un enlace de descarga de 48 h y hasta 5 descargas (reanudables). Si vuelve a poner su código en ese plazo, recibe el enlace otra vez; después queda usado.
+- Probar sin publicar: con la sesión del panel abierta, entra a `fchj.studio/?stash=1`.
+- Textos de la sección (etiqueta y pasos): `content/site.json` → `stash`.

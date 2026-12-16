@@ -142,7 +142,7 @@ button.y{background:var(--y);border-color:var(--y);color:#120f0c}button.g2{backg
 .hint{font-size:13px;color:var(--mute);margin:6px 0 0}
 </style></head><body><div class="w">
 <div class="top"><h1>Beats · FICHAJE</h1>
-<?php if ($admin): ?><div style="display:flex;gap:8px"><a class="btn" href="/#beats" target="_blank" style="background:none;color:var(--ink)">Ver en la web</a>
+<?php if ($admin): ?><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="stash.php" style="background:var(--y);border-color:var(--y);color:#120f0c">Stash Kit (códigos)</a><a class="btn" href="/#beats" target="_blank" style="background:none;color:var(--ink)">Ver en la web</a>
 <form method="post"><input type="hidden" name="csrf" value="<?= h(csrf()) ?>"><button class="g2" name="action" value="logout">Salir</button></form></div><?php endif; ?></div>
 <?php if ($flash): ?><div class="msg <?= $flash[1] === 'err' ? 'err' : '' ?>"><?= h($flash[0]) ?></div><?php endif; ?>
 

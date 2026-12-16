@@ -6,7 +6,7 @@ RewriteCond %{HTTP_HOST} ^www\. [NC]
 RewriteRule ^ https://fchj.studio%{REQUEST_URI} [L,R=301]
 # No exponer archivos de trabajo
 RewriteRule ^(src|tools|beats-data)/ - [F,L]
-RewriteRule ^api/_lib\.php$ - [F,L]
+RewriteRule ^api/_[a-z]+\.php$ - [F,L]
 RewriteRule ^beats-admin/auth\.php$ - [F,L]
 <FilesMatch "^(build\.py|README\.md|netlify\.toml)$">
   Require all denied
