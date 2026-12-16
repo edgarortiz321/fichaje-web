@@ -7,7 +7,7 @@ require_once __DIR__ . '/_lib.php';
 
 const STASH_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789'; // sin 0/O, 1/I/L para que no se confundan
 const STASH_LINK_HOURS = 48;     // horas que dura el enlace de descarga después de canjear
-const STASH_MAX_DOWNLOADS = 5;   // descargas por código (por si falla o cambia de dispositivo)
+const STASH_MAX_DOWNLOADS = 3;   // reintentos del mismo enlace si la descarga se corta
 const STASH_MAX_FAILS = 10;      // intentos fallidos por IP por hora
 
 function stash_dir(): string {

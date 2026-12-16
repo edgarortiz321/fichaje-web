@@ -1,7 +1,7 @@
 <?php
 // FCHJ STASH KIT · API pública.
 // GET  → {active, ready}: si la promo está activa y el kit subido (la web muestra la sección solo entonces).
-// POST {code} → canjea el código y devuelve un enlace de descarga temporal.
+// POST {code} → canjea el código (una sola vez) y devuelve un enlace de descarga temporal.
 declare(strict_types=1);
 require __DIR__ . '/_stash.php';
 header('Content-Type: application/json; charset=utf-8');
@@ -42,17 +42,12 @@ $res = stash_tx(function (array &$d) use ($raw) {
     $c = &$d['codes'][$code];
     if (($c['s'] ?? '') === 'anulado') return $fail('Ese código fue anulado. Escríbele a @fichaje.als por Instagram.');
 
-    if (($c['s'] ?? '') === 'canjeado') {
-        // Mismo código otra vez: si todavía está dentro del plazo, se reemite el enlace (por si falló la descarga).
-        if ($now > ($c['exp'] ?? 0) || ($c['dl'] ?? 0) >= STASH_MAX_DOWNLOADS) {
-            return $fail('Este código ya se usó. Cada código sirve para una sola persona.');
-        }
-    } else {
-        $c['s'] = 'canjeado';
-        $c['used'] = date('Y-m-d H:i');
-        $c['exp'] = $now + STASH_LINK_HOURS * 3600;
-        $c['dl'] = 0;
-    }
+    // Cada código se canjea UNA sola vez. Si hubo un problema real, se libera desde el panel.
+    if (($c['s'] ?? '') === 'canjeado') return $fail('Este código ya se usó. Cada código sirve una sola vez; si tuviste un problema con la descarga, escríbele a @fichaje.als por Instagram.');
+    $c['s'] = 'canjeado';
+    $c['used'] = date('Y-m-d H:i');
+    $c['exp'] = $now + STASH_LINK_HOURS * 3600;
+    $c['dl'] = 0;
     $tok = bin2hex(random_bytes(20));
     $c['tok'] = hash('sha256', $tok);
     unset($d['fails'][$key]);

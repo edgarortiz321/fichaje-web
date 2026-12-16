@@ -90,6 +90,15 @@ if ($action !== '') {
         });
         if ($code) $_SESSION['given'] = [$code, $to]; else flash('No quedan códigos disponibles. Genera más abajo.', 'err');
     }
+    if ($action === 'release') {
+        $code = (string)($_POST['code'] ?? '');
+        stash_tx(function (array &$d) use ($code) {
+            if (($d['codes'][$code]['s'] ?? '') !== 'canjeado') return;
+            $c = &$d['codes'][$code];
+            $c['s'] = 'entregado'; $c['released'] = date('Y-m-d H:i'); unset($c['tok'], $c['exp'], $c['used'], $c['dl']);
+        });
+        flash("Código $code liberado: la persona puede canjearlo otra vez.");
+    }
     if (in_array($action, ['void', 'restore'], true)) {
         $code = (string)($_POST['code'] ?? '');
         stash_tx(function (array &$d) use ($code, $action) {
@@ -177,7 +186,7 @@ td code{font:600 15px ui-monospace,Menlo,monospace;letter-spacing:.04em}td form{
   <p>Sección en la web: <?php if ($d['active'] && $kit): ?><span class="on">visible, se puede canjear</span><?php elseif ($d['active']): ?><span class="offc">activada, pero oculta hasta que subas el kit</span><?php else: ?><span class="offc">oculta (promo pausada)</span><?php endif; ?></p>
   <form method="post" style="margin:0"><input type="hidden" name="csrf" value="<?= h(csrf()) ?>">
     <button class="<?= $d['active'] ? 'g2' : 'y' ?>" name="action" value="toggle"><?= $d['active'] ? 'Pausar promo' : 'Activar promo' ?></button></form>
-  <p class="hint">Mientras está pausada, solo tú (con la sesión abierta) puedes probar el canje desde “Probar la sección”. Cada código da un enlace que dura <?= STASH_LINK_HOURS ?> h y hasta <?= STASH_MAX_DOWNLOADS ?> descargas; si la persona vuelve a poner su código dentro de ese plazo, recibe el enlace de nuevo.</p>
+  <p class="hint">Mientras está pausada, solo tú (con la sesión abierta) puedes probar el canje desde “Probar la sección”. Cada código se canjea una sola vez. Al canjearlo, la persona recibe un enlace que dura <?= STASH_LINK_HOURS ?> h y admite <?= STASH_MAX_DOWNLOADS ?> intentos por si la descarga se corta. Si alguien te escribe porque no pudo descargar, usa “Liberar” en su código.</p>
 </div>
 
 <h2>3 · Archivo del kit</h2>
@@ -206,7 +215,7 @@ td code{font:600 15px ui-monospace,Menlo,monospace;letter-spacing:.04em}td form{
 <tr data-s="<?= h($c['s']) ?>"><td><code><?= h($code) ?></code></td><td><span class="pill s-<?= h($c['s']) ?>"><?= h($c['s']) ?></span></td>
 <td><?= h($c['to'] ?? '') ?></td><td><?= h($c['given'] ?? '') ?></td><td><?= h($c['used'] ?? '') ?></td><td><?= (int)($c['dl'] ?? 0) ?></td>
 <td><form method="post"><input type="hidden" name="csrf" value="<?= h(csrf()) ?>"><input type="hidden" name="code" value="<?= h($code) ?>">
-<?php if ($c['s'] === 'anulado'): ?><button class="g2" name="action" value="restore">Reactivar</button><?php else: ?><button class="d" name="action" value="void">Anular</button><?php endif; ?></form></td></tr>
+<?php if ($c['s'] === 'canjeado'): ?><button class="g2" name="action" value="release" title="Permite canjearlo otra vez (si la descarga le falló)">Liberar</button> <?php endif; ?><?php if ($c['s'] === 'anulado'): ?><button class="g2" name="action" value="restore">Reactivar</button><?php else: ?><button class="d" name="action" value="void">Anular</button><?php endif; ?></form></td></tr>
 <?php endforeach; ?>
 </tbody></table></div>
 <?php endif; ?>

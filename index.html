@@ -751,7 +751,7 @@ if(false)fetch('/api/beats.php',{cache:'no-store'}).then(r=>r.ok?r.json():{beats
       const mb=info.sizeMB?` · ${info.sizeMB} MB`:'';
       $('#stBox').innerHTML=`<div class="ok"><h3>¡Listo!</h3><p style="margin:0 0 4px">Tu código fue canjeado. Descarga el kit:</p>
         <a class="btn" id="stDl" href="${esc(j.url)}">Descargar FCHJ STASH KIT VOL.1${esc(mb)}</a>
-        <p class="sm">El enlace funciona hasta el ${esc(fdate(String(j.expires).slice(0,10)))} y permite ${esc(j.left)} descargas. Si se corta o quieres bajarlo en otro dispositivo, vuelve a poner tu mismo código aquí.${inApp?' '+tipApp:''}</p></div>`;
+        <p class="sm">El enlace funciona hasta el ${esc(fdate(String(j.expires).slice(0,10)))} y admite ${esc(j.left)} intentos de descarga. No cierres esta página hasta que termine: si la descarga se corta, toca el botón otra vez. El código ya quedó usado.${inApp?' '+tipApp:''}</p></div>`;
       if(window.gtag)gtag('event','stash_redeem');
     }catch(err){say(err.message,true);go.disabled=false;go.textContent='Descargar el kit'}
   });

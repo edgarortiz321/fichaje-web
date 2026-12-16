@@ -63,6 +63,6 @@ Todo se maneja desde **fchj.studio/beats-admin → "Stash Kit (códigos)"** (mis
 2. **Generar códigos** (formato `FCHJ-XXXX-XXXX`, sin letras confusas como O/0 o I/1).
 3. **Activar promo** → aparece la sección "Descarga FCHJ STASH KIT VOL.1" en la web y el enlace "Stash Kit" en el menú. Pausar la oculta al instante.
 4. Por cada fan que cumple los pasos: **"Dar el siguiente código"** → copia el mensaje y pégalo en el DM. El enlace ya trae el código puesto.
-- Cada código: un enlace de descarga de 48 h y hasta 5 descargas (reanudables). Si vuelve a poner su código en ese plazo, recibe el enlace otra vez; después queda usado.
+- Cada código se canjea **una sola vez**. Al canjear recibe un enlace de 48 h con 3 intentos (reanudables) por si se corta. Si alguien no pudo descargar, usa **Liberar** en su código y podrá canjearlo de nuevo.
 - Probar sin publicar: con la sesión del panel abierta, entra a `fchj.studio/?stash=1`.
 - Textos de la sección (etiqueta y pasos): `content/site.json` → `stash`.
